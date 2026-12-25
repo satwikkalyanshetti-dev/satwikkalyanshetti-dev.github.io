@@ -1,28 +1,56 @@
+
+// Mobile Navigation
 const menuToggle = document.getElementById('menuToggle');
 const nav = document.getElementById('nav');
-menuToggle.addEventListener('click', () => nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
 
+if (menuToggle && nav) {
+  menuToggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+
+  nav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+    });
+  });
+}
+
+// Dark and Light Theme
 const themeToggle = document.getElementById('themeToggle');
-themeToggle.addEventListener('click', () => {
-  document.body.classList.toggle('light');
-  themeToggle.textContent = document.body.classList.contains('light') ? '☾' : '☼';
-});
 
-document.getElementById('year').textContent = new Date().getFullYear();
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('light');
 
-// PERSONALISE THESE LINKS before publishing:
-const GITHUB_USERNAME = 'YOUR_GITHUB_USERNAME';
-const AGRICOLLECT_REPO_URL = 'https://github.com/YOUR_GITHUB_USERNAME/AgriCollect';
-const githubUrl = GITHUB_USERNAME === 'YOUR_GITHUB_USERNAME'
-  ? 'https://github.com/' : `https://github.com/${GITHUB_USERNAME}`;
-document.getElementById('githubHero').href = githubUrl;
-document.getElementById('githubContact').href = githubUrl;
-document.getElementById('agriLink').href = AGRICOLLECT_REPO_URL;
+    themeToggle.textContent =
+      document.body.classList.contains('light') ? '☾' : '☼';
+  });
+}
 
+// Automatic Copyright Year
+const yearElement = document.getElementById('year');
 
-// Export the current Biodata or Resume page to PDF using the browser print dialog.
-// In the dialog, choose "Save as PDF" as the destination.
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// Satwik Kalyanshetti GitHub Profile
+const GITHUB_USERNAME = 'satwikkalyanshetti-dev';
+
+const githubUrl = `https://github.com/${GITHUB_USERNAME}`;
+
+const githubHero = document.getElementById('githubHero');
+const githubContact = document.getElementById('githubContact');
+
+if (githubHero) {
+  githubHero.href = githubUrl;
+}
+
+if (githubContact) {
+  githubContact.href = githubUrl;
+}
+
+// Download Resume or Biodata as PDF
 function downloadPagePDF() {
   window.print();
 }
