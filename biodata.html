@@ -4,35 +4,190 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal biodata of Satwik Kalyanshetti">
   <title>Biodata | Satwik Kalyanshetti</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .biodata-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .biodata-photo {
+      background: #162238;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 15px;
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(0,0,0,.2);
+      text-align: center;
+    }
+
+    .biodata-photo img {
+      display: block;
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 10px;
+      border: 2px solid #60a5fa;
+    }
+
+    .biodata-photo p {
+      color: #a7b4c8;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .biodata-details {
+      width: 100%;
+    }
+
+    .biodata-details h2,
+    .biodata-about h2 {
+      margin-bottom: 18px;
+      color: #60a5fa;
+    }
+
+    .biodata-about {
+      margin-top: 30px;
+      padding: 30px;
+    }
+
+    .biodata-about p {
+      color: #a7b4c8;
+      line-height: 1.8;
+    }
+
+    .page-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    @media(max-width: 700px) {
+      .biodata-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .biodata-photo {
+        max-width: 260px;
+        margin: 0 auto;
+      }
+
+      .biodata-photo img {
+        height: 300px;
+      }
+
+      .biodata-about {
+        padding: 22px;
+      }
+
+      .page-actions {
+        flex-direction: column;
+      }
+
+      .page-actions .button {
+        width: 100%;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+
+      body {
+        background: white !important;
+        color: #202938 !important;
+      }
+
+      .site-header,
+      footer,
+      .page-actions,
+      .privacy-note {
+        display: none !important;
+      }
+
+      .section.inner-page {
+        max-width: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .biodata-layout {
+        grid-template-columns: 180px 1fr;
+        gap: 20px;
+      }
+
+      .biodata-photo,
+      .personal-card,
+      .biodata-about {
+        background: white !important;
+        color: #202938 !important;
+        box-shadow: none;
+        border: 1px solid #d1d5db;
+      }
+
+      .biodata-photo img {
+        height: 220px;
+      }
+
+      .detail strong,
+      .biodata-about p {
+        color: #202938 !important;
+      }
+
+      .detail span {
+        color: #64748b !important;
+      }
+
+      .biodata-about {
+        margin-top: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
   <header class="site-header">
     <a class="brand" href="index.html">Satwik<span>.</span></a>
+
     <nav class="page-nav">
       <a href="index.html">Home</a>
       <a href="resume.html">View Resume</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+
+    <button class="theme-toggle" id="themeToggle"
+      aria-label="Toggle light and dark theme">☼</button>
   </header>
 
   <main class="section inner-page">
+
     <div class="section-heading">
       <p class="eyebrow">PERSONAL PROFILE</p>
       <h1>Biodata <span>of Satwik Kalyanshetti</span></h1>
     </div>
 
     <div class="biodata-layout">
+
       <div class="biodata-photo">
-        <img src="assets/profile.webp" alt="Satwik Kalyanshetti profile photo">
+        <img src="assets/profile.webp"
+             alt="Satwik Kalyanshetti profile photo">
+        <p>Satwik Kalyanshetti</p>
       </div>
 
       <div class="personal-card biodata-details">
+
         <h2>Personal Details</h2>
 
         <div class="detail">
-          <span>Full name</span>
+          <span>Full Name</span>
           <strong>Satwik Kalyanshetti</strong>
         </div>
 
@@ -42,7 +197,7 @@
         </div>
 
         <div class="detail">
-          <span>Date of birth</span>
+          <span>Date of Birth</span>
           <strong>20/10/2006</strong>
         </div>
 
@@ -67,24 +222,26 @@
         </div>
 
         <div class="detail">
-          <span>Languages known</span>
+          <span>Languages Known</span>
           <strong>Kannada, English and Hindi</strong>
         </div>
 
         <div class="detail">
           <span>Interests</span>
-          <strong>Web development, software development and technology</strong>
+          <strong>Web Development, Software Development and Technology</strong>
         </div>
 
         <div class="detail">
           <span>Strengths</span>
-          <strong>Hardworking, quick learner and teamwork</strong>
+          <strong>Hardworking, Quick Learner and Teamwork</strong>
         </div>
+
       </div>
     </div>
 
     <div class="about-card biodata-about">
       <h2>About Me</h2>
+
       <p>
         I am Satwik Kalyanshetti, a Computer Science Engineering student
         at Maratha Mandal Engineering College (MMEC), affiliated with
@@ -97,16 +254,20 @@
     </div>
 
     <p class="privacy-note">
-      Please review your personal details before publishing them publicly.
+      Review your personal information before publishing it publicly.
     </p>
 
     <div class="page-actions">
       <a class="button secondary" href="index.html">← Back to Home</a>
+
       <a class="button secondary" href="resume.html">View Resume →</a>
-      <button class="button primary" type="button" onclick="downloadPagePDF()">
+
+      <button class="button primary" type="button"
+        onclick="downloadPagePDF()">
         Download Biodata PDF ↓
       </button>
     </div>
+
   </main>
 
   <footer>
@@ -116,5 +277,6 @@
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
