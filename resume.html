@@ -4,9 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Resume of Satwik Kalyanshetti, Computer Science Engineering student.">
+  <meta name="description" content="Resume of Satwik Kalyanshetti">
   <title>Satwik Kalyanshetti | Resume</title>
   <link rel="stylesheet" href="style.css">
+
   <style>
     .resume-page {
       max-width: 900px;
@@ -15,31 +16,56 @@
     }
 
     .resume-document {
-      background: #ffffff;
+      background: #fff;
       color: #202938;
-      padding: 48px 55px;
+      padding: 45px 50px;
       border-radius: 10px;
       box-shadow: 0 15px 45px rgba(0,0,0,.25);
       line-height: 1.5;
     }
 
+    /* PROFILE HEADER */
+
+    .resume-profile {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      margin-bottom: 20px;
+    }
+
+    .resume-profile-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .resume-photo {
+      width: 125px;
+      height: 145px;
+      object-fit: cover;
+      object-position: center;
+      border: 3px solid #2563a6;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
     .resume-document h1 {
       color: #14243c;
-      font-size: 32px;
+      font-size: 30px;
       letter-spacing: 1px;
       margin-bottom: 5px;
     }
 
     .resume-role {
       color: #2563a6;
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 600;
       margin-bottom: 12px;
     }
 
     .resume-contact {
       color: #475569;
-      font-size: 13px;
+      font-size: 12.5px;
       overflow-wrap: anywhere;
     }
 
@@ -50,27 +76,29 @@
     .resume-divider {
       border: 0;
       border-top: 2px solid #2563a6;
-      margin: 20px 0;
+      margin: 18px 0;
     }
 
+    /* RESUME SECTIONS */
+
     .resume-section {
-      margin-top: 23px;
+      margin-top: 20px;
     }
 
     .resume-section h2 {
       color: #17365d;
-      font-size: 16px;
+      font-size: 15px;
       text-transform: uppercase;
       letter-spacing: 1px;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 6px;
-      margin-bottom: 10px;
+      padding-bottom: 5px;
+      margin-bottom: 9px;
     }
 
     .resume-section p,
     .resume-section li {
       color: #374151;
-      font-size: 13.5px;
+      font-size: 13px;
     }
 
     .resume-section ul {
@@ -78,7 +106,7 @@
     }
 
     .resume-section li {
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .resume-subheading {
@@ -91,23 +119,25 @@
 
     .resume-subheading strong {
       color: #202938;
-      font-size: 14px;
+      font-size: 13.5px;
     }
 
     .resume-muted {
       color: #64748b !important;
-      font-size: 12.5px !important;
+      font-size: 12px !important;
     }
 
     .resume-skills {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px 25px;
+      gap: 7px 20px;
     }
 
     .resume-skills p {
       margin: 0;
     }
+
+    /* BUTTONS */
 
     .resume-actions {
       display: flex;
@@ -117,6 +147,8 @@
       margin: 25px 0 45px;
     }
 
+    /* MOBILE */
+
     @media(max-width: 600px) {
       .resume-page {
         margin: 25px auto;
@@ -124,11 +156,21 @@
       }
 
       .resume-document {
-        padding: 25px 20px;
+        padding: 25px 18px;
+      }
+
+      .resume-profile {
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .resume-photo {
+        width: 95px;
+        height: 115px;
       }
 
       .resume-document h1 {
-        font-size: 25px;
+        font-size: 21px;
       }
 
       .resume-skills {
@@ -136,10 +178,12 @@
       }
     }
 
+    /* PDF PRINT */
+
     @media print {
       @page {
         size: A4;
-        margin: 13mm;
+        margin: 12mm;
       }
 
       body {
@@ -164,7 +208,15 @@
         padding: 0;
         border-radius: 0;
         box-shadow: none;
-        color: #202938 !important;
+      }
+
+      .resume-photo {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .resume-section {
+        break-inside: avoid;
       }
 
       .resume-document h1,
@@ -173,10 +225,6 @@
       .resume-section p,
       .resume-section li {
         color: #202938 !important;
-      }
-
-      .resume-section {
-        break-inside: avoid;
       }
 
       a {
@@ -191,36 +239,52 @@
 
   <header class="site-header">
     <a class="brand" href="index.html">Satwik<span>.</span></a>
+
     <nav>
       <a href="index.html">Home</a>
       <a href="biodata.html">Biodata</a>
       <a href="resume.html">Resume</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
+
+    <button class="theme-toggle" id="themeToggle"
+      aria-label="Toggle theme">☼</button>
   </header>
 
   <main class="resume-page">
 
     <article class="resume-document">
 
-      <header>
-        <h1>SATWIK KALYANS HETTI</h1>
-        <p class="resume-role">
-          Computer Science Engineering Student
-        </p>
+      <!-- PROFILE PHOTO AND CONTACT DETAILS -->
 
-        <p class="resume-contact">
-          Chadchan, Vijayapura, Karnataka, India<br>
-          Phone: 9980364391<br>
-          Email:
-          <a href="mailto:satwikkalyanshetti@gmail.com">
-            satwikkalyanshetti@gmail.com
-          </a><br>
-          GitHub:
-          <a href="https://github.com/satwikkalyanshetti-dev" target="_blank" rel="noopener">
-            github.com/satwikkalyanshetti-dev
-          </a>
-        </p>
+      <header class="resume-profile">
+
+        <div class="resume-profile-info">
+          <h1>SATWIK KALYANS HETTI</h1>
+
+          <p class="resume-role">
+            Computer Science and Engineering Student
+          </p>
+
+          <p class="resume-contact">
+            Chadchan, Vijayapura, Karnataka, India<br>
+            Phone: 9980364391<br>
+            Email:
+            <a href="mailto:satwikkalyanshetti@gmail.com">
+              satwikkalyanshetti@gmail.com
+            </a><br>
+            GitHub:
+            <a href="https://github.com/satwikkalyanshetti-dev">
+              github.com/satwikkalyanshetti-dev
+            </a>
+          </p>
+        </div>
+
+        <img
+          src="assets/profile.webp"
+          alt="Satwik Kalyanshetti profile photo"
+          class="resume-photo"
+        >
+
       </header>
 
       <hr class="resume-divider">
@@ -228,11 +292,11 @@
       <section class="resume-section">
         <h2>Career Objective</h2>
         <p>
-          Motivated Computer Science Engineering student seeking an
-          opportunity to apply programming and web development skills
-          in practical projects. Interested in learning new technologies,
-          improving problem-solving abilities and contributing to
-          meaningful software development work.
+          Motivated Computer Science and Engineering student seeking
+          opportunities to apply programming, web development and
+          problem-solving skills in practical projects. Interested in
+          learning new technologies and contributing to meaningful
+          software development work.
         </p>
       </section>
 
@@ -240,7 +304,7 @@
         <h2>Education</h2>
 
         <div class="resume-subheading">
-          <strong>Bachelor of Engineering – Computer Science</strong>
+          <strong>Bachelor of Engineering – Computer Science and Engineering</strong>
           <strong>CGPA: 6.9</strong>
         </div>
 
@@ -248,7 +312,7 @@
         <p class="resume-muted">
           Affiliated with Visvesvaraya Technological University (VTU)
         </p>
-        <p class="resume-muted">Currently pursuing 5th semester</p>
+        <p class="resume-muted">Currently pursuing 5th Semester</p>
       </section>
 
       <section class="resume-section">
@@ -256,7 +320,7 @@
 
         <div class="resume-skills">
           <p><strong>Programming:</strong> C, Java</p>
-          <p><strong>Web:</strong> HTML, CSS, JavaScript, PHP</p>
+          <p><strong>Web Technologies:</strong> HTML, CSS, JavaScript, PHP</p>
           <p><strong>Database:</strong> MySQL</p>
           <p><strong>Tools:</strong> Git, GitHub, VS Code</p>
         </div>
@@ -331,7 +395,7 @@
   <footer>
     <a class="brand" href="index.html">Satwik<span>.</span></a>
     <p>© 2026 Satwik Kalyanshetti</p>
-    <a href="#top">Back to top ↑</a>
+    <a href="index.html">Back to Home ↑</a>
   </footer>
 
   <script src="script.js"></script>
