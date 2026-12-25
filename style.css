@@ -1,28 +1,93 @@
+/* =====================================
+   SATWIK KALYANS HETTI - DARK THEME
+===================================== */
 
-/* Satwik Kalyanshetti Portfolio Improvements */
+:root {
+  color-scheme: dark;
+}
 
-/* Smooth image display */
+html {
+  background: #0b1120;
+}
+
+body {
+  background: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Header and footer */
+.site-header,
+.site-footer {
+  background: #111827 !important;
+  color: #f8fafc !important;
+}
+
+/* Main sections */
+section,
+main,
+.inner-page {
+  background-color: transparent;
+  color: #e2e8f0;
+}
+
+/* Cards */
+.card,
+.about-card,
+.personal-card,
+.project-card,
+.contact-card,
+.resume-document,
+.project-info {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-color: #334155 !important;
+}
+
+/* Headings and paragraphs */
+h1, h2, h3, h4,
+p, li, span, label {
+  color: inherit;
+}
+
+/* Links */
+a {
+  color: #60a5fa;
+}
+
+a:hover {
+  color: #93c5fd;
+}
+
+/* Buttons */
+.button {
+  background: #2563eb;
+  color: #ffffff !important;
+  border-color: #2563eb;
+}
+
+/* Form fields */
+input,
+textarea,
+select {
+  background: #1e293b !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+}
+
+/* Navigation */
+.nav-links {
+  background: #111827;
+}
+
+/* Project images */
+.project-card img,
 .photo-frame img,
 .biodata-photo img,
 .resume-photo {
   display: block;
 }
 
-/* Better project card appearance */
-.project-card {
-  overflow: hidden;
-}
-
-.project-info {
-  min-width: 0;
-}
-
-/* Better contact links */
-.contact-card .text-link {
-  word-break: break-word;
-}
-
-/* Better mobile navigation */
+/* Mobile layout */
 @media (max-width: 620px) {
   .site-header {
     padding-left: 18px;
@@ -53,8 +118,13 @@
   }
 }
 
-/* Print improvements for resume and biodata */
+/* Print improvements */
 @media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
   a {
     text-decoration: none !important;
   }
