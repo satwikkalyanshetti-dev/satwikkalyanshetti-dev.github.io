@@ -4,148 +4,337 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Resume of Satwik Kalyanshetti">
-  <title>Resume | Satwik Kalyanshetti</title>
+  <meta name="description" content="Resume of Satwik Kalyanshetti, Computer Science Engineering student.">
+  <title>Satwik Kalyanshetti | Resume</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .resume-page {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .resume-document {
+      background: #ffffff;
+      color: #202938;
+      padding: 48px 55px;
+      border-radius: 10px;
+      box-shadow: 0 15px 45px rgba(0,0,0,.25);
+      line-height: 1.5;
+    }
+
+    .resume-document h1 {
+      color: #14243c;
+      font-size: 32px;
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+    }
+
+    .resume-role {
+      color: #2563a6;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .resume-contact {
+      color: #475569;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .resume-contact a {
+      color: #2563a6;
+    }
+
+    .resume-divider {
+      border: 0;
+      border-top: 2px solid #2563a6;
+      margin: 20px 0;
+    }
+
+    .resume-section {
+      margin-top: 23px;
+    }
+
+    .resume-section h2 {
+      color: #17365d;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .resume-section p,
+    .resume-section li {
+      color: #374151;
+      font-size: 13.5px;
+    }
+
+    .resume-section ul {
+      padding-left: 20px;
+    }
+
+    .resume-section li {
+      margin-bottom: 5px;
+    }
+
+    .resume-subheading {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .resume-subheading strong {
+      color: #202938;
+      font-size: 14px;
+    }
+
+    .resume-muted {
+      color: #64748b !important;
+      font-size: 12.5px !important;
+    }
+
+    .resume-skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 25px;
+    }
+
+    .resume-skills p {
+      margin: 0;
+    }
+
+    .resume-actions {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 25px 0 45px;
+    }
+
+    @media(max-width: 600px) {
+      .resume-page {
+        margin: 25px auto;
+        padding: 0 10px;
+      }
+
+      .resume-document {
+        padding: 25px 20px;
+      }
+
+      .resume-document h1 {
+        font-size: 25px;
+      }
+
+      .resume-skills {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 13mm;
+      }
+
+      body {
+        background: white !important;
+        color: #202938 !important;
+        font-family: Arial, sans-serif;
+      }
+
+      .site-header,
+      footer,
+      .resume-actions {
+        display: none !important;
+      }
+
+      .resume-page {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .resume-document {
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+        color: #202938 !important;
+      }
+
+      .resume-document h1,
+      .resume-section h2,
+      .resume-subheading strong,
+      .resume-section p,
+      .resume-section li {
+        color: #202938 !important;
+      }
+
+      .resume-section {
+        break-inside: avoid;
+      }
+
+      a {
+        color: #202938 !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
   <header class="site-header">
     <a class="brand" href="index.html">Satwik<span>.</span></a>
-    <nav class="page-nav">
+    <nav>
       <a href="index.html">Home</a>
-      <a href="biodata.html">View Biodata</a>
+      <a href="biodata.html">Biodata</a>
+      <a href="resume.html">Resume</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
   </header>
 
-  <main class="section inner-page">
+  <main class="resume-page">
 
-    <div class="section-heading">
-      <p class="eyebrow">CAREER PROFILE</p>
-      <h1>My <span>Resume</span></h1>
-    </div>
+    <article class="resume-document">
 
-    <div class="resume-document">
+      <header>
+        <h1>SATWIK KALYANS HETTI</h1>
+        <p class="resume-role">
+          Computer Science Engineering Student
+        </p>
 
-      <div class="resume-top">
-        <div>
-          <h2>Satwik Kalyanshetti</h2>
-          <p>Computer Science &amp; Engineering Student</p>
-          <p class="resume-contact">
-            satwikkalyanshetti@gmail.com · 9980364391
-          </p>
-          <p class="resume-contact">
-            Chadchan, Vijayapura, Karnataka
-          </p>
-          <p class="resume-contact">
-            GitHub: satwikkalyanshetti-dev
-          </p>
+        <p class="resume-contact">
+          Chadchan, Vijayapura, Karnataka, India<br>
+          Phone: 9980364391<br>
+          Email:
+          <a href="mailto:satwikkalyanshetti@gmail.com">
+            satwikkalyanshetti@gmail.com
+          </a><br>
+          GitHub:
+          <a href="https://github.com/satwikkalyanshetti-dev" target="_blank" rel="noopener">
+            github.com/satwikkalyanshetti-dev
+          </a>
+        </p>
+      </header>
+
+      <hr class="resume-divider">
+
+      <section class="resume-section">
+        <h2>Career Objective</h2>
+        <p>
+          Motivated Computer Science Engineering student seeking an
+          opportunity to apply programming and web development skills
+          in practical projects. Interested in learning new technologies,
+          improving problem-solving abilities and contributing to
+          meaningful software development work.
+        </p>
+      </section>
+
+      <section class="resume-section">
+        <h2>Education</h2>
+
+        <div class="resume-subheading">
+          <strong>Bachelor of Engineering – Computer Science</strong>
+          <strong>CGPA: 6.9</strong>
         </div>
 
-        <img class="resume-photo" src="assets/profile.webp" alt="Satwik Kalyanshetti profile photo">
-      </div>
-
-      <section>
-        <h3>Career Objective</h3>
-        <p>
-          To build a successful career in the Information Technology
-          industry by continuously improving my technical knowledge,
-          programming and problem-solving skills. I aim to work on
-          innovative projects, learn new technologies and contribute
-          positively to an organization.
-        </p>
-      </section>
-
-      <section>
-        <h3>Education</h3>
-
-        <p><strong>Bachelor of Engineering – Computer Science and Engineering</strong></p>
         <p>Maratha Mandal Engineering College (MMEC)</p>
-        <p>Visvesvaraya Technological University (VTU)</p>
-        <p>Current Semester: 5th Semester</p>
-        <p>CGPA: 6.9</p>
-      </section>
-
-      <section>
-        <h3>Technical Skills</h3>
-
-        <p><strong>Programming Languages:</strong> C, Java</p>
-        <p><strong>Web Technologies:</strong> HTML, CSS, JavaScript, PHP</p>
-        <p><strong>Database:</strong> MySQL</p>
-        <p><strong>Tools:</strong> Git, GitHub, Visual Studio Code</p>
-      </section>
-
-      <section>
-        <h3>Projects</h3>
-
-        <p><strong>Knight Bite – QR-Based Food Ordering Website</strong></p>
-        <p>
-          A web development project focused on a QR-based food
-          ordering experience. This project demonstrates my interest
-          in creating user-friendly websites and developing practical
-          web-based solutions.
+        <p class="resume-muted">
+          Affiliated with Visvesvaraya Technological University (VTU)
         </p>
-        <p class="muted">
-          GitHub:
-          <a href="https://github.com/satwikkalyanshetti-dev/satwikkalyanshetti-dev.github.io" target="_blank" rel="noopener">
-            View GitHub Repository
+        <p class="resume-muted">Currently pursuing 5th semester</p>
+      </section>
+
+      <section class="resume-section">
+        <h2>Technical Skills</h2>
+
+        <div class="resume-skills">
+          <p><strong>Programming:</strong> C, Java</p>
+          <p><strong>Web:</strong> HTML, CSS, JavaScript, PHP</p>
+          <p><strong>Database:</strong> MySQL</p>
+          <p><strong>Tools:</strong> Git, GitHub, VS Code</p>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2>Projects</h2>
+
+        <div class="resume-subheading">
+          <strong>Knight Bite – QR-Based Food Ordering Website</strong>
+        </div>
+
+        <ul>
+          <li>
+            Worked on a QR-based food ordering website concept designed
+            to make the ordering process convenient for users.
+          </li>
+          <li>
+            Explored web development technologies to create a
+            user-friendly digital ordering experience.
+          </li>
+          <li>
+            Technologies: HTML, CSS and JavaScript.
+          </li>
+        </ul>
+
+        <p class="resume-muted">
+          Project repository:
+          <a href="https://github.com/satwikkalyanshetti-dev/satwikkalyanshetti-dev.github.io">
+            GitHub
           </a>
         </p>
       </section>
 
-      <section>
-        <h3>Strengths</h3>
+      <section class="resume-section">
+        <h2>Strengths</h2>
+        <ul>
+          <li>Willingness to learn new technologies.</li>
+          <li>Interest in problem-solving and programming.</li>
+          <li>Adaptability and continuous self-improvement.</li>
+          <li>Interest in practical project development.</li>
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Areas of Interest</h2>
         <p>
-          Quick Learning · Hardworking · Positive Attitude ·
-          Teamwork · Determination
+          Web Development · Software Development · Programming ·
+          Database Management
         </p>
       </section>
 
-      <section>
-        <h3>Areas of Interest</h3>
-        <p>
-          Web Development · Software Development ·
-          Learning New Technologies · Problem Solving
-        </p>
-      </section>
-
-      <section>
-        <h3>Languages Known</h3>
+      <section class="resume-section">
+        <h2>Languages</h2>
         <p>Kannada · English · Hindi</p>
       </section>
 
-      <section>
-        <h3>Certifications / Experience</h3>
-        <p class="muted">
-          Add relevant courses, certificates, internships or
-          experience here when available.
-        </p>
-      </section>
+    </article>
 
-    </div>
-
-    <div class="page-actions">
-      <a class="button secondary" href="index.html">← Back to Home</a>
-      <button class="button primary" type="button" onclick="downloadPagePDF()">
-        Download Resume PDF ↓
+    <div class="resume-actions">
+      <button class="button primary" onclick="window.print()">
+        Download Resume as PDF ↓
       </button>
-    </div>
 
-    <p class="privacy-note">
-      Use the Download Resume PDF button and choose "Save as PDF"
-      in the print window. Your profile photo and resume content
-      will be included.
-    </p>
+      <a class="button secondary" href="index.html">
+        Back to Portfolio
+      </a>
+    </div>
 
   </main>
 
   <footer>
     <a class="brand" href="index.html">Satwik<span>.</span></a>
-    <p>© <span id="year"></span> Satwik Kalyanshetti</p>
-    <a href="index.html">Home</a>
+    <p>© 2026 Satwik Kalyanshetti</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
