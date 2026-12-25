@@ -1,46 +1,79 @@
 
-// Mobile Navigation
-const menuToggle = document.getElementById('menuToggle');
-const nav = document.getElementById('nav');
+/* =========================================
+   SATWIK KALYANS HETTI - PORTFOLIO SCRIPT
+========================================= */
+
+
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
 
 if (menuToggle && nav) {
-  menuToggle.addEventListener('click', () => {
-    nav.classList.toggle('open');
+
+  menuToggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+
+    const isOpen = nav.classList.contains("active");
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", isOpen);
   });
 
-  nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
+  nav.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+      nav.classList.remove("active");
+      menuToggle.textContent = "☰";
+      menuToggle.setAttribute("aria-expanded", "false");
     });
+
   });
+
 }
 
-// Dark and Light Theme
-const themeToggle = document.getElementById('themeToggle');
+
+/* DARK AND LIGHT THEME */
+
+const themeToggle = document.getElementById("themeToggle");
 
 if (themeToggle) {
-  themeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('light');
 
-    themeToggle.textContent =
-      document.body.classList.contains('light') ? '☾' : '☼';
+  themeToggle.addEventListener("click", () => {
+
+    document.body.classList.toggle("light");
+
+    const isLight = document.body.classList.contains("light");
+
+    themeToggle.textContent = isLight ? "☾" : "☼";
+
+    themeToggle.setAttribute(
+      "aria-label",
+      isLight ? "Switch to dark theme" : "Switch to light theme"
+    );
+
   });
+
 }
 
-// Automatic Copyright Year
-const yearElement = document.getElementById('year');
+
+/* AUTOMATIC COPYRIGHT YEAR */
+
+const yearElement = document.getElementById("year");
 
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// Satwik Kalyanshetti GitHub Profile
-const GITHUB_USERNAME = 'satwikkalyanshetti-dev';
+
+/* GITHUB PROFILE LINKS */
+
+const GITHUB_USERNAME = "satwikkalyanshetti-dev";
 
 const githubUrl = `https://github.com/${GITHUB_USERNAME}`;
 
-const githubHero = document.getElementById('githubHero');
-const githubContact = document.getElementById('githubContact');
+const githubHero = document.getElementById("githubHero");
+const githubContact = document.getElementById("githubContact");
 
 if (githubHero) {
   githubHero.href = githubUrl;
@@ -50,7 +83,29 @@ if (githubContact) {
   githubContact.href = githubUrl;
 }
 
-// Download Resume or Biodata as PDF
+
+/* DOWNLOAD RESUME OR BIODATA AS PDF */
+
 function downloadPagePDF() {
   window.print();
 }
+
+
+/* CLOSE MOBILE MENU WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", (event) => {
+
+  if (
+    nav &&
+    menuToggle &&
+    !nav.contains(event.target) &&
+    !menuToggle.contains(event.target)
+  ) {
+
+    nav.classList.remove("active");
+    menuToggle.textContent = "☰";
+    menuToggle.setAttribute("aria-expanded", "false");
+
+  }
+
+});
