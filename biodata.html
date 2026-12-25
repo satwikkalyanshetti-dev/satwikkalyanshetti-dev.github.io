@@ -104,6 +104,7 @@
       body {
         background: white !important;
         color: #202938 !important;
+        font-family: Arial, sans-serif;
       }
 
       .site-header,
@@ -135,6 +136,11 @@
 
       .biodata-photo img {
         height: 220px;
+      }
+
+      .biodata-details h2,
+      .biodata-about h2 {
+        color: #17365d !important;
       }
 
       .detail strong,
@@ -176,11 +182,16 @@
 
     <div class="biodata-layout">
 
+      <!-- YOUR PROFILE PHOTO -->
+
       <div class="biodata-photo">
-        <img src="assets/profile.webp"
-             alt="Satwik Kalyanshetti profile photo">
+        <img
+          src="assets/profile.webp"
+          alt="Satwik Kalyanshetti profile photo">
         <p>Satwik Kalyanshetti</p>
       </div>
+
+      <!-- PERSONAL DETAILS -->
 
       <div class="personal-card biodata-details">
 
@@ -239,6 +250,8 @@
       </div>
     </div>
 
+    <!-- ABOUT ME -->
+
     <div class="about-card biodata-about">
       <h2>About Me</h2>
 
@@ -257,13 +270,19 @@
       Review your personal information before publishing it publicly.
     </p>
 
-    <div class="page-actions">
-      <a class="button secondary" href="index.html">← Back to Home</a>
+    <!-- PAGE BUTTONS -->
 
-      <a class="button secondary" href="resume.html">View Resume →</a>
+    <div class="page-actions">
+      <a class="button secondary" href="index.html">
+        ← Back to Home
+      </a>
+
+      <a class="button secondary" href="resume.html">
+        View Resume →
+      </a>
 
       <button class="button primary" type="button"
-        onclick="downloadPagePDF()">
+        onclick="window.print()">
         Download Biodata PDF ↓
       </button>
     </div>
